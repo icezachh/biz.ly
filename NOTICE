@@ -1,0 +1,9 @@
+Biz.ly — attribution notice
+
+This project references the public documentation and feature design of EasyBill by Dr Aran Castro:
+https://github.com/AranCastro/EasyBill
+
+The upstream repository identifies its licence as the MIT License. Its licence notice is reproduced in THIRD-PARTY-LICENSES/EasyBill-MIT.txt. Biz.ly is a separate web implementation; it is not the original Kotlin/Jetpack Compose Android app and this package does not claim source-level equivalence.
+
+WebToApp is a separate project:
+https://github.com/shiaho777/web-to-app

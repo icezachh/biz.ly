@@ -1,0 +1,15 @@
+{
+  "name": "Biz.ly — Business Manager",
+  "short_name": "Biz.ly",
+  "description": "Offline-first billing, stock and accounts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6fb",
+  "theme_color": "#6558a7",
+  "icons": [
+    { "src": "./bizly-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./bizly-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
